@@ -190,7 +190,7 @@ Cleaned dataset ready for monthly refresh
 Action Items Master Spreadsheet with implementation roadmap
 
 ## Screenshot
-Example: ![Dashboard Preview]()​
+Example: ![Dashboard Preview](https://github.com/black5kitten/UKGiftshop/blob/main/ukgiftshop.png)​
 
 ### Author
 Akancha Kesarwani
